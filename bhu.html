@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://127.0.0.1:5500/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>Miss Ammara Learn Academy</title>
+<link rel="stylesheet" href="./bhu_files/style.css">
+<style type="text/css" id="operaUserStyle"></style></head>
+
+<body>
+
+<header>
+<h1>Miss Ammara Learn Academy</h1>
+<p>Quality Education For Bright Future</p>
+</header>
+
+<nav>
+<a href="http://127.0.0.1:5500/#">Home</a>
+<a href="http://127.0.0.1:5500/#about">About</a>
+<a href="http://127.0.0.1:5500/#courses">Courses</a>
+<a href="http://127.0.0.1:5500/#results">Results</a>
+<a href="http://127.0.0.1:5500/#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h2>Welcome To Our Academy</h2>
+<p>Best preparation for 9th &amp; 10th Class Board Exams</p>
+<button>Join Now</button>
+</section>
+
+<section id="about" class="about">
+<h2>About Our Academy</h2>
+<p>
+Miss Ammara Learn Academy provides quality education for 9th and 10th class students.
+Our mission is to prepare students for board exams with excellent teaching.
+</p>
+</section>
+
+<section id="courses" class="courses">
+<h2>Our Courses</h2>
+
+<div class="course-box">
+<h3>9th Class</h3>
+<p>Full preparation for board exams</p>
+</div>
+
+<div class="course-box">
+<h3>10th Class</h3>
+<p>Complete board exam preparation</p>
+</div>
+
+<div class="course-box">
+<h3>Computer Science</h3>
+<p>Programming and basic computing</p>
+</div>
+
+</section>
+
+<section id="results" class="results">
+<h2>Latest Results</h2>
+
+<table>
+<tbody><tr>
+<th>Student Name</th>
+<th>Class</th>
+<th>Marks</th>
+</tr>
+
+<tr>
+<td>Ali</td>
+<td>9th</td>
+<td>480</td>
+</tr>
+
+<tr>
+<td>Ahmed</td>
+<td>10th</td>
+<td>510</td>
+</tr>
+
+</tbody></table>
+
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact Us</h2>
+<p>Phone: </p>
+<p>Email: academy@email.com</p>
+</section>
+<section class="results">
+<h2>Check Student Result</h2>
+
+<input type="text" id="roll" placeholder="Enter Roll Number">
+<button onclick="checkResult()">Check Result</button>
+
+<div id="resultBox"></div>
+
+</section>
+
+<script>
+
+function checkResult(){
+
+let roll=document.getElementById("roll").value;
+let result=document.getElementById("resultBox");
+
+if(roll=="101"){
+result.innerHTML="Name: Ali <br> Class: 9th <br> Marks: 480";
+}
+
+else if(roll=="102"){
+result.innerHTML="Name: Ahmed <br> Class: 10th <br> Marks: 510";
+}
+
+else{
+result.innerHTML="Result Not Found";
+}
+
+}
+
+</script>
+<footer>
+<p>© 2026 Miss Ammara Learn Academy</p>
+</footer>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
